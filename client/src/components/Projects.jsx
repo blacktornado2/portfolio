@@ -11,15 +11,6 @@ import { useTheme } from "../lib/ThemeContext";
 
 const projects = [
   {
-    title: "Ankit's Portfolio",
-    description:
-      "This site itself — a full-stack monorepo, not a static template. A NestJS + Prisma API powers the blog's comments, likes, and JWT-gated admin panel, while the React frontend ships a canvas draw tool and three playable games. Deployed across Vercel, Render, and Neon.",
-    tech: ["React", "Vite", "Nest.js", "Prisma", "PostgreSQL", "Tailwind CSS", "Framer Motion"],
-    github: `${myGithub}/portfolio`,
-    live: "https://bhardwajankit.com",
-    image: portfolioPreview,
-  },
-  {
     title: "Odyssey Tours",
     description:
       "A platform for luxury travel agencies: each journey gets its own private, agency-branded page with flights, stays, and a day-by-day plan, opened with a single QR code. Agency teams draft, review, and publish trips in a shared workspace, so clients get a page instead of a PDF itinerary.",
@@ -34,6 +25,15 @@ const projects = [
     tech: ["Next.js", "Tailwind CSS"],
     live: "https://yatrikam.com",
     image: yatrikamPreview,
+  },
+  {
+    title: "Ankit's Portfolio",
+    description:
+      "This site itself — a full-stack monorepo, not a static template. A NestJS + Prisma API powers the blog's comments, likes, and JWT-gated admin panel, while the React frontend ships a canvas draw tool and three playable games. Deployed across Vercel, Render, and Neon.",
+    tech: ["React", "Vite", "Nest.js", "Prisma", "PostgreSQL", "Tailwind CSS", "Framer Motion"],
+    github: `${myGithub}/portfolio`,
+    live: "https://bhardwajankit.com",
+    image: portfolioPreview,
   },
   {
     title: "Vitano",
