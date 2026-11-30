@@ -5,6 +5,7 @@ import portfolioPreview from "../assets/images/portfolio-hero.png";
 import vitanoPreview from "../assets/images/vitano-preview.png";
 import yatrikamPreview from "../assets/images/yatrikam-home.jpg";
 import odysseyPreview from "../assets/images/odyssey-home.jpg";
+import gvsPreview from "../assets/images/getvisaservices-home.jpg";
 import { myGithub } from "../constants";
 import { HEADER_ANIM, SUBHEADER_ANIM, CARD_BORDER, VIEWPORT_ONCE, cardVariantsSlow } from "../lib/animations";
 import { useTheme } from "../lib/ThemeContext";
@@ -25,6 +26,15 @@ const projects = [
     tech: ["Next.js", "Tailwind CSS"],
     live: "https://yatrikam.com",
     image: yatrikamPreview,
+  },
+  {
+    title: "Get Visa Services",
+    description:
+      "The website for a tourist-visa consultancy serving Indian travellers, with searchable destinations, a page for each country, and a blog. A password-protected admin editor updates countries and posts, and statically generated pages refresh as soon as changes are saved. Designed mobile-first.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Drizzle ORM", "Vercel Blob"],
+    github: `${myGithub}/get-visa-services`,
+    live: "https://www.getvisaservices.in",
+    image: gvsPreview,
   },
   {
     title: "Ankit's Portfolio",
