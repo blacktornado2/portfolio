@@ -23,7 +23,7 @@ const projects = [
     title: "Yatrikam",
     description:
       "A lead-generation site for a corporate travel company that runs team offsites, sales incentive trips, and conferences. A quote form sits right in the hero, alongside featured trips, a services catalogue, and one-tap WhatsApp chat, so companies can enquire in under a minute.",
-    tech: ["Next.js", "Tailwind CSS"],
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Drizzle ORM", "Vercel Blob", "Zod"],
     live: "https://yatrikam.com",
     image: yatrikamPreview,
   },
