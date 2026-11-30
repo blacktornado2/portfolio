@@ -3,8 +3,8 @@ import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import portfolioPreview from "../assets/images/portfolio-hero.png";
 import vitanoPreview from "../assets/images/vitano-preview.png";
-import utkarshPreview from "../assets/images/utkarsh-portfolio.png";
-import odysseyPreview from "../assets/images/odyssey-hompage.png";
+import yatrikamPreview from "../assets/images/yatrikam-home.jpg";
+import odysseyPreview from "../assets/images/odyssey-home.jpg";
 import { myGithub } from "../constants";
 import { HEADER_ANIM, SUBHEADER_ANIM, CARD_BORDER, VIEWPORT_ONCE, cardVariantsSlow } from "../lib/animations";
 import { useTheme } from "../lib/ThemeContext";
@@ -20,11 +20,20 @@ const projects = [
     image: portfolioPreview,
   },
   {
-    title: "Odyssey",
+    title: "Odyssey Tours",
     description:
-      "A private portal for luxury travel — each trip gets its own branded page, shareable via QR code, with itineraries, flights, hotels, and experiences curated by the travel director. Built for Vagabond to replace static PDF itineraries with a living digital experience clients actually enjoy.",
+      "A platform for luxury travel agencies: each journey gets its own private, agency-branded page with flights, stays, and a day-by-day plan, opened with a single QR code. Agency teams draft, review, and publish trips in a shared workspace, so clients get a page instead of a PDF itinerary.",
     tech: ["Nest.js", "React.js", "Clerk", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL", "Claude Code"],
+    live: "https://odysseytours.in",
     image: odysseyPreview,
+  },
+  {
+    title: "Yatrikam",
+    description:
+      "A lead-generation site for a corporate travel company that runs team offsites, sales incentive trips, and conferences. A quote form sits right in the hero, alongside featured trips, a services catalogue, and one-tap WhatsApp chat, so companies can enquire in under a minute.",
+    tech: ["Next.js", "Tailwind CSS"],
+    live: "https://yatrikam.com",
+    image: yatrikamPreview,
   },
   {
     title: "Vitano",
@@ -34,14 +43,6 @@ const projects = [
     github: `${myGithub}/vitano`,
     live: "https://www.vitano.in",
     image: vitanoPreview,
-  },
-  {
-    title: "Utkarsh Chaudhary — Portfolio",
-    description:
-      "A developer portfolio for a senior engineer specializing in scalable distributed systems and production AI. Bold typography, a minimal dark aesthetic, and smooth scroll-driven animations throughout.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    live: "https://www.utkarshch.com",
-    image: utkarshPreview,
   },
 ];
 
